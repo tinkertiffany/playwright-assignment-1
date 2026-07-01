@@ -1,49 +1,53 @@
-# Playwright Automation Framework
+# Playwright Automation Assignment
 
-## Framework
+## Project Overview
 
-- Playwright with JavaScript
+This project automates UI testing for the SauceDemo e-commerce website using Playwright with JavaScript.
+
+## Framework Choice
+
+- Playwright Test
+- JavaScript
 - Page Object Model (POM)
-- GitHub Actions
-- HTML Reports
 
 ## Why Playwright?
 
 - Fast execution
-- Auto waits
-- Cross-browser support
-- Parallel execution
-- Easy CI/CD integration
+- Built-in auto-waiting
+- Cross-browser support (Chromium, Firefox, WebKit)
+- Supports both UI and API testing
+- Easy setup with built-in HTML reports
 
-## Project Structure
+## Test Coverage
 
-```
-tests/
-pages/
-utils/
-playwright.config.js
-package.json
-```
+### Positive Tests
+- Valid Login
+- Add Product to Cart
+- Checkout Product
+- Logout
 
-## Installation
+### Negative Tests
+- Invalid Password
+- Invalid Username
+- Empty Username
+- Empty Password
+- Locked-Out User
+
+## How to Run
+
+Install dependencies:
 
 ```bash
 npm install
 ```
 
-## Run Tests
+Run all tests:
 
 ```bash
 npx playwright test
 ```
 
-## Run in headed mode
-
-```bash
-npx playwright test --headed
-```
-
-## Generate HTML Report
+View HTML report:
 
 ```bash
 npx playwright show-report
@@ -51,8 +55,9 @@ npx playwright show-report
 
 ## Future Enhancements
 
+- Parallel execution across browsers
+- Allure reporting
 - Data-driven testing
-- Parallel execution
-- Allure Reports
-- Jenkins Integration
-- Docker Support
+- Environment-based configuration
+- Docker integration
+- Jenkins/GitHub Actions CI/CD
